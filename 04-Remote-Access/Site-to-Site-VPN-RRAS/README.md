@@ -138,7 +138,7 @@ Tạo một Demand-dial Interface với thông tin:
 
 Các thông tin xác thực được cấu hình tương ứng với tài khoản đã tạo trên máy chủ VPN ở đầu đối diện.
 
-![Demand-dial Interface tại Hà Nội](images/06-demand-dial-interface-hanoi-hcm.png)
+![Demand-dial Interface tại Hà Nội](images/02-demand-dial-interface-hanoi-hcm.png)
 
 ### 3.5. Cấu hình định tuyến tĩnh (Static Routes)
 
@@ -182,7 +182,7 @@ Hệ thống ghi nhận thông tin phiên kết nối gắn với tài khoản x
 
 Kết quả này được sử dụng để đối chiếu thông tin xác thực và trạng thái phiên kết nối trên VPN Server.
 
-![Kiểm tra phiên kết nối VPN](images/10-remote-access-session.png)
+![Kiểm tra phiên kết nối VPN](images/03-remote-access-session.png)
 
 ### 4.2. Kiểm tra cấu hình IP trên Client HCM
 
@@ -208,7 +208,7 @@ Kết quả kiểm thử ghi nhận 4/4 gói tin phản hồi thành công, vớ
 
 Điều này chứng minh lưu lượng mạng từ Client HCM có thể được định tuyến qua hai VPN Gateway để đến được Domain Controller tại Hà Nội.
 
-![Kiểm tra Ping liên chi nhánh](images/12-cross-site-ping-test.png)
+![Kiểm tra Ping liên chi nhánh](images/04-cross-site-ping-test.png)
 
 ### 4.4. Kiểm tra truy cập tài nguyên SMB liên chi nhánh
 
@@ -228,7 +228,7 @@ Sau khi xác thực bằng tài khoản có quyền truy cập, Client hiển th
 
 Kết quả xác nhận máy trạm tại chi nhánh Hồ Chí Minh có thể truy cập tài nguyên chia sẻ trên máy chủ tại Hà Nội thông qua kết nối liên chi nhánh.
 
-![Truy cập SMB liên chi nhánh](images/13-cross-site-smb-access.png)
+![Truy cập SMB liên chi nhánh](images/05-cross-site-smb-access.png)
 
 ## 5. Kết quả đạt được
 
