@@ -48,12 +48,12 @@ Thông qua các bài thực hành trong nhóm này, các nội dung kiến thứ
     ├── README.md
     └── images/
         ├── 01-network-topology.png
-        ├── 03-ad-user-accounts.png
-        ├── 04-shared-folder-permissions.png
-        ├── 05-efs-group-policy.png
-        ├── 06-gpupdate.png
-        ├── 07-efs-certificate.png
-        └── 10-other-user-access-denied.png
+        ├── 02-ad-user-accounts.png
+        ├── 03-shared-folder-permissions.png
+        ├── 04-efs-group-policy.png
+        ├── 05-gpupdate.png
+        ├── 06-efs-certificate.png
+        └── 07-other-user-access-denied.png
 ```
 
 ## 6. Định hướng mở rộng
