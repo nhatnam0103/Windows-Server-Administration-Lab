@@ -65,7 +65,7 @@ Các địa chỉ được kiểm tra:
 
 Kết quả kiểm tra ping cho thấy VPN Server có thể giao tiếp với cả hai thiết bị, xác nhận cấu hình kết nối mạng ban đầu hoạt động bình thường.
 
-![Kiểm tra kết nối mạng](images/03-network-connectivity-test.png)
+![Kiểm tra kết nối mạng](images/02-network-connectivity-test.png)
 
 ### 3.2. Tạo tài khoản người dùng VPN
 
@@ -84,7 +84,7 @@ Sau khi tạo tài khoản, truy cập thuộc tính người dùng và thiết 
 
 Thao tác này cho phép tài khoản được sử dụng để xác thực khi thiết lập kết nối truy cập từ xa.
 
-![Tạo tài khoản VPN](images/04-vpn-user-account.png)
+![Tạo tài khoản VPN](images/03-vpn-user-account.png)
 
 ### 3.3. Cài đặt và kích hoạt dịch vụ RRAS
 
@@ -96,7 +96,7 @@ RRAS đảm nhiệm chức năng cung cấp dịch vụ truy cập từ xa và �
 
 Kết quả sau khi kích hoạt, dịch vụ RRAS hiển thị trạng thái đang hoạt động trên máy chủ `WIN-3310ULIVEUD`.
 
-![RRAS đang hoạt động](images/06-rras-service-running.png)
+![RRAS đang hoạt động](images/04-rras-service-running.png)
 
 ### 3.4. Cấu hình kết nối VPN trên Client
 
@@ -113,7 +113,7 @@ Sau khi hoàn tất cấu hình, sử dụng tài khoản VPN đã tạo để x
 
 Giao diện Network Connections hiển thị trạng thái Connected, xác nhận Client đã thiết lập thành công phiên kết nối VPN bằng giao thức PPTP.
 
-![Trạng thái kết nối VPN thành công](images/08-client-vpn-connected.png)
+![Trạng thái kết nối VPN thành công](images/05-client-vpn-connected.png)
 
 ## 4. Kiểm thử và nghiệm thu
 
@@ -127,7 +127,7 @@ Tại mục Remote Access Clients, hệ thống ghi nhận một phiên kết n�
 
 Kết quả này xác nhận VPN Server đã tiếp nhận và ghi nhận phiên truy cập từ xa của Client.
 
-![Phiên VPN đang hoạt động trên Server](images/09-rras-remote-access-clients.png)
+![Phiên VPN đang hoạt động trên Server](images/06-rras-remote-access-clients.png)
 
 ### 4.2. Kiểm tra truy cập tài nguyên chia sẻ nội bộ
 
@@ -143,7 +143,7 @@ Kết quả cho thấy máy trạm có thể truy cập các tài nguyên chia s
 
 Điều này chứng minh máy Client có thể truy cập tài nguyên chia sẻ trong mạng LAN thông qua kết nối VPN đã thiết lập.
 
-![Truy cập tài nguyên SMB nội bộ](images/10-internal-smb-share-access.png)
+![Truy cập tài nguyên SMB nội bộ](images/07-internal-smb-share-access.png)
 
 ## 5. Kết quả đạt được
 
