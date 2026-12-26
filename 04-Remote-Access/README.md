@@ -91,12 +91,9 @@ Thông qua các bài thực hành trong nhóm này, các nội dung kiến thứ
 │   ├── README.md
 │   └── images/
 │       ├── 01-network-topology.png
-│       ├── 02-vpn-server-network-config.png
 │       ├── 03-network-connectivity-test.png
 │       ├── 04-vpn-user-account.png
-│       ├── 05-vpn-user-dial-in-permission.png
 │       ├── 06-rras-service-running.png
-│       ├── 07-client-vpn-configuration.png
 │       ├── 08-client-vpn-connected.png
 │       ├── 09-rras-remote-access-clients.png
 │       └── 10-internal-smb-share-access.png
@@ -105,16 +102,8 @@ Thông qua các bài thực hành trong nhóm này, các nội dung kiến thứ
     ├── README.md
     └── images/
         ├── 01-network-topology.png
-        ├── 02-ip-addressing-configuration.png
-        ├── 03-wan-connectivity-test.png
-        ├── 04-rras-configuration-hanoi.png
-        ├── 05-rras-configuration-hcm.png
-        ├── 06-demand-dial-interface-hanoi.png
-        ├── 07-demand-dial-interface-hcm.png
-        ├── 08-static-routes-configuration.png
-        ├── 09-vpn-tunnel-connected.png
+        ├── 06-demand-dial-interface-hanoi-hcm.png
         ├── 10-remote-access-session.png
-        ├── 11-client-ip-configuration.png
         ├── 12-cross-site-ping-test.png
         └── 13-cross-site-smb-access.png
 ```
