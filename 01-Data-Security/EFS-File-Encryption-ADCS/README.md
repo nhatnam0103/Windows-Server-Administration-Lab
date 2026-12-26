@@ -69,7 +69,7 @@ Hai tài khoản được tạo để phục vụ kịch bản kiểm thử:
 | hungnq | Nguyen Quoc Hung | Chủ sở hữu và người mã hóa tập tin |
 | nghialv | Le Van Nghia | Người dùng khác kiểm thử truy cập |
 
-![Active Directory Users](./images/03-ad-user-accounts.png)
+![Active Directory Users](./images/02-ad-user-accounts.png)
 
 ### 3.2. Tạo và cấu hình thư mục chia sẻ
 
@@ -85,7 +85,7 @@ Cấu hình Advanced Sharing với các thông số:
 | Share Permissions | Everyone |
 | Allowed Permissions | Change, Read |
 
-![Shared Folder Permissions](./images/04-shared-folder-permissions.png)
+![Shared Folder Permissions](./images/03-shared-folder-permissions.png)
 
 **Mục đích:** Tạo môi trường kiểm thử trong đó nhiều tài khoản Domain có thể truy cập thư mục chia sẻ ở mức quyền Share, nhưng quyền đọc nội dung tập tin đã mã hóa vẫn phụ thuộc vào chứng chỉ EFS tương ứng.
 
@@ -103,7 +103,7 @@ Kết quả kiểm tra hiển thị:
 
 Điều này cho thấy chưa có chính sách EFS được cấu hình tại vị trí GPO đang kiểm tra, bao gồm cấu hình Data Recovery Agent (DRA) thông qua chính sách này.
 
-![EFS Group Policy](./images/05-efs-group-policy.png)
+![EFS Group Policy](./images/04-efs-group-policy.png)
 
 Sau khi kiểm tra cấu hình, thực hiện cập nhật Group Policy trên máy chủ bằng lệnh:
 
@@ -111,7 +111,7 @@ Sau khi kiểm tra cấu hình, thực hiện cập nhật Group Policy trên m�
 gpupdate /force
 ```
 
-![Group Policy Update](./images/06-gpupdate.png)
+![Group Policy Update](./images/05-gpupdate.png)
 
 ### 3.4. Xác minh chứng chỉ EFS được cấp bởi Enterprise CA
 
@@ -136,7 +136,7 @@ Thông tin chứng chỉ được ghi nhận:
 | Purpose | Encrypting File System |
 | Private Key | Associated with user certificate |
 
-![EFS Certificate](./images/07-efs-certificate.png)
+![EFS Certificate](./images/06-efs-certificate.png)
 
 **Kết quả:** Tài khoản `hungnq` có chứng chỉ EFS được cấp bởi CA nội bộ `NHATNAM-CA`, phục vụ quá trình mã hóa và giải mã dữ liệu.
 
@@ -200,7 +200,7 @@ You do not have permission to open this file.
 See the owner of the file or an administrator to obtain permission.
 ```
 
-![Unauthorized Access Denied](./images/10-other-user-access-denied.png)
+![Unauthorized Access Denied](./images/07-other-user-access-denied.png)
 
 **Đánh giá:**
 
