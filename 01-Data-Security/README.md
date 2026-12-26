@@ -48,14 +48,11 @@ Thông qua các bài thực hành trong nhóm này, các nội dung kiến thứ
     ├── README.md
     └── images/
         ├── 01-network-topology.png
-        ├── 02-server-roles.png
         ├── 03-ad-user-accounts.png
         ├── 04-shared-folder-permissions.png
         ├── 05-efs-group-policy.png
         ├── 06-gpupdate.png
         ├── 07-efs-certificate.png
-        ├── 08-encrypted-file.png
-        ├── 09-owner-access-success.png
         └── 10-other-user-access-denied.png
 ```
 
