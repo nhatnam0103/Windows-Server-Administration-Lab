@@ -91,21 +91,21 @@ Thông qua các bài thực hành trong nhóm này, các nội dung kiến thứ
 │   ├── README.md
 │   └── images/
 │       ├── 01-network-topology.png
-│       ├── 03-network-connectivity-test.png
-│       ├── 04-vpn-user-account.png
-│       ├── 06-rras-service-running.png
-│       ├── 08-client-vpn-connected.png
-│       ├── 09-rras-remote-access-clients.png
-│       └── 10-internal-smb-share-access.png
+│       ├── 02-network-connectivity-test.png
+│       ├── 03-vpn-user-account.png
+│       ├── 04-rras-service-running.png
+│       ├── 05-client-vpn-connected.png
+│       ├── 06-rras-remote-access-clients.png
+│       └── 07-internal-smb-share-access.png
 │
 └── Site-to-Site-VPN-RRAS/
     ├── README.md
     └── images/
         ├── 01-network-topology.png
-        ├── 06-demand-dial-interface-hanoi-hcm.png
-        ├── 10-remote-access-session.png
-        ├── 12-cross-site-ping-test.png
-        └── 13-cross-site-smb-access.png
+        ├── 02-demand-dial-interface-hanoi-hcm.png
+        ├── 03-remote-access-session.png
+        ├── 04-cross-site-ping-test.png
+        └── 05-cross-site-smb-access.png
 ```
 
 ## 8. Định hướng mở rộng
